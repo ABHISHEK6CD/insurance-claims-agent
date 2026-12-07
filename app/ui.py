@@ -78,7 +78,7 @@ with tab_claim:
         m3.metric("AI cost", f"Rs {r['cost_inr']:.2f}")
         for f in r["flags"]:
             st.write(("🔴 " if f["severity"] == "reject" else "🟡 ") + f"**{f['code']}**: {f['message']}")
-        st.info(r["note"])
+        st.info(r["note"].replace("\n", "  \n"))  # Markdown joins single line breaks: keep each line of the note
 
         st.subheader("What the AI read (a person can correct it)")
         scalar = {k: v for k, v in r["fields"].items() if k != "line_items"}
