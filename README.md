@@ -201,7 +201,7 @@ deal, the inputs come from the client during discovery.
 You need Python 3.12 and a Gemini API key (free from [Google AI Studio](https://aistudio.google.com/apikey)).
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/insurance-claims-agent.git
+git clone https://github.com/ABHISHEK6CD/insurance-claims-agent.git
 cd insurance-claims-agent
 python -m venv .venv
 .venv\Scripts\activate            # Mac/Linux: source .venv/bin/activate
