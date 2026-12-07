@@ -1,0 +1,8 @@
+google-genai>=1.0        # Google's own Gemini SDK: reads images and PDFs
+pydantic>=2.7            # the fixed form the AI must fill
+pillow>=10.1             # draws the sample claim forms
+reportlab>=4.0           # draws the sample invoices (PDF)
+streamlit>=1.40          # demo app
+pandas>=2.0              # tables in the app
+python-dotenv>=1.0
+pytest>=8.0
